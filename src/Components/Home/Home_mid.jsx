@@ -16,9 +16,9 @@ import { FaShareAlt } from "react-icons/fa";
 
 const Home_mid = () => {
   const videoRef = useRef([]);
-//   means videoRef = {
-//   current: []
-// }
+  //   means videoRef = {
+  //   current: []
+  // }
 
   const handelplay = (currentIndex) => {
     videoRef.current.forEach((video, index) => {
@@ -208,7 +208,7 @@ const Home_mid = () => {
         <div className="input w-full flex justify-start px-9 py-5 gap-5">
           <div className="img w-9 ">
             <img
-              alt="Arijit Pramanik"
+              alt=""
               draggable="true"
               src="https://pbs.twimg.com/profile_images/2042180933348982785/cJiNwIa1_normal.jpg"
               className="w-full object-contain rounded-full"
@@ -262,7 +262,7 @@ const Home_mid = () => {
       </div>
 
       {posts.map((i, index) => (
-        // i => single  obj 
+        // i => single  obj
         <div
           key={i.id}
           className="posts w-full border  border-y-[#2F3336] border-x-black py-3 px-7"
@@ -271,20 +271,33 @@ const Home_mid = () => {
             <div className="user_info flex gap-2">
               <div className="img w-fit overflow-hidden ">
                 <img
-                  alt="Arijit Pramanik"
+                  alt=""
                   draggable="true"
                   src={i.user_img}
                   className="w-[34px] object-cover rounded-full"
                 />
               </div>
               <div className="about_user&post flex flex-col gap-.5">
-                <div className="info_user space-x-2">
+                <div className="info_user_largescreen hidden md:block  space-x-2">
                   <span className="font-medium"> {i.user_name}</span>
                   <span className="text-sm text-gray-500">{i.user_id}</span>
                   <span className="text-sm text-gray-500">
                     {i.post_time} ago
                   </span>
                 </div>
+
+                <div className=" block md:hidden info_user_mobile space-x-2">
+                  <div className="flex flex-col">
+                    <span className="font-medium"> {i.user_name}</span>
+                    <div className="user_site_info">
+                      <span className="text-sm text-gray-500">{i.user_id}</span>
+                      <span className="text-sm text-gray-500">
+                        {i.post_time} ago
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
                 <div className="post_heading">
                   <span className="text-sm">{i.topic}</span>
                 </div>

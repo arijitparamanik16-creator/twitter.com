@@ -35,12 +35,12 @@ const Home = () => {
         <Home_mid />
       </section>
 
-      <section className=" hidden md:block md:w-[28vw] xl:w-[23vw] 3xl:w[23vw]">
+      <section className=" hidden md:block md:w-[28vw] xl:w-[23vw] 3xl:w[23vw] ">
         <Home_right />
       </section>
 
-      <div className="  home_footer w-full block sm:hidden fixed left-2 right-2 bottom-0 z-30 ">
-        <div className="icons w-full h-[40px] flex justify-around items-center bg-black opacity-90 backdrop-blur-3xl">
+      <div className="  home_footer w-full  block sm:hidden fixed left-2 right-2 bottom-0 z-30  ">
+        <div className="icons w-full h-[58px] flex justify-around items-center bg-black opacity-90 backdrop-blur-3xl">
         {footer_icons.map((i)=>(
           <span key={i.id} className="font-bold text-2xl ">{i.img}</span>
 
