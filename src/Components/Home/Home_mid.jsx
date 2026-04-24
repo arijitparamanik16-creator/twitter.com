@@ -35,9 +35,9 @@ const Home_mid = () => {
       type: "image",
 
       user_img:
-        "https://pbs.twimg.com/profile_images/2042180933348982785/cJiNwIa1_normal.jpg",
-      user_name: "Mr. Pramanik",
-      user_id: "Arijit@450",
+        "/img/microsoft.webp",
+      user_name: "Microsoft",
+      user_id: "micro@",
       post_time: "21 hr",
       topic: "About Web Field",
       des1: "Thank you @GalParallaxe for your generosity.🙏",
@@ -54,7 +54,7 @@ const Home_mid = () => {
       type: "video",
 
       user_img:
-        "https://pbs.twimg.com/profile_images/2042180933348982785/cJiNwIa1_normal.jpg",
+        "/img/naruto.webp",
 
       user_name: "Mr. Pramanik",
       user_id: "Arijit@450",
@@ -74,7 +74,7 @@ const Home_mid = () => {
       type: "image",
 
       user_img:
-        "https://th.bing.com/th?q=Google+Logo+White+Background&w=120&h=120&c=1&rs=1&qlt=70&o=7&cb=1&dpr=1.4&pid=InlineBlock&rm=3&mkt=en-IN&cc=IN&setlang=en&adlt=moderate&t=1&mw=247",
+        "/img/google.webp",
 
       user_name: "www.google.com",
       user_id: "google@10",
@@ -94,7 +94,7 @@ const Home_mid = () => {
       type: "image",
 
       user_img:
-        "https://th.bing.com/th?q=Google+Logo+White+Background&w=120&h=120&c=1&rs=1&qlt=70&o=7&cb=1&dpr=1.4&pid=InlineBlock&rm=3&mkt=en-IN&cc=IN&setlang=en&adlt=moderate&t=1&mw=247",
+        "/img/google.webp",
 
       user_name: "www.google.com",
       user_id: "google@10",
@@ -114,7 +114,7 @@ const Home_mid = () => {
       type: "image",
 
       user_img:
-        "https://th.bing.com/th?q=Microsoft+Windows+7+Logo&w=120&h=120&c=1&rs=1&qlt=70&o=7&cb=1&dpr=1.4&pid=InlineBlock&rm=3&mkt=en-IN&cc=IN&setlang=en&adlt=moderate&t=1&mw=247",
+        "/img/microsoft.webp",
 
       user_name: "Mr. Pramanik",
       user_id: "Arijit@450",
@@ -133,10 +133,10 @@ const Home_mid = () => {
       id: 5,
       type: "video",
 
-      user_img:
-        "https://th.bing.com/th?q=Tokyo+TV+Logo+2D+Model&w=120&h=120&c=1&rs=1&qlt=70&o=7&cb=1&dpr=1.4&pid=InlineBlock&rm=3&mkt=en-IN&cc=IN&setlang=en&adlt=moderate&t=1&mw=247",
+       user_img:
+        "/img/Crunchyroll.webp",
 
-      user_name: "Tv Tokyo",
+      user_name: "Crunchyroll",
       user_id: "@tvtokyo",
       post_time: "14 hr",
       topic: "looking for best songs?",
@@ -153,8 +153,8 @@ const Home_mid = () => {
       id: 6,
       type: "video",
 
-      user_img:
-        "https://th.bing.com/th/id/OIP.LZJX66B4YwTqa01PIpZ02AHaC6?w=283&h=137&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3",
+     user_img:
+        "/img/Mappa.webp",
 
       user_name: "studio mappa",
       user_id: "Mappa",
@@ -173,11 +173,11 @@ const Home_mid = () => {
       id: 7,
       type: "video",
 
-      user_img:
-        "https://pbs.twimg.com/profile_images/2042180933348982785/cJiNwIa1_normal.jpg",
+    user_img:
+        "/img/Crunchyroll.webp",
 
-      user_name: "Mr. Pramanik",
-      user_id: "Arijit@450",
+      user_name: "crunchyroll",
+      user_id: "crInida",
       post_time: "21 hr",
       topic: "Your name",
       des1: "Full story is based on the two strangers who knows each other very well but even still not remember their names",
@@ -210,7 +210,7 @@ const Home_mid = () => {
             <img
               alt=""
               draggable="true"
-              src="https://pbs.twimg.com/profile_images/2042180933348982785/cJiNwIa1_normal.jpg"
+              src="/img/naruto.webp"
               className="w-full object-contain rounded-full"
             />
           </div>
